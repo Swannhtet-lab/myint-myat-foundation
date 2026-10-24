@@ -4,273 +4,272 @@
     "year": 2025,
     "category": "donations",
     "title": "ကျောင်းလှုပ်ရှားမှု",
-    "image": "src/assets/0-02-06-3b011b1d5890a9a37b09fb775aa4f5365e6b678e095fd5f1e155851fe4700ec7_1da9d82a39f99a17.jpg"
+    "image": "src/assets/စာအုပ်လှူဒါန်းခြင်း.jpg"
   },
   {
     "id": 2,
     "year": 2025,
     "category": "schoolarship",
     "title": "ကျောင်းလှုပ်ရှားမှု",
-    "image": "src/assets/0-02-06-3b011b1d5890a9a37b09fb775aa4f5365e6b678e095fd5f1e155851fe4700ec7_1da9d82a39f99a17.jpg"
+    "image": "src/assets/နဝမအကြိမ်ပညာသင်ဆုပေးအပ်ပွဲ-၂၀၂၅.JPG"
   },
   {
     "id": 3,
-    "year": 2025,
+    "year": 2023,
     "category": "grudates",
     "title": "ပညာရေးလှုပ်ရှားမှု",
-    "image": "/images/gallery3.jpg"
+    "image": "src/assets/zwehtet-ဆေးတက္ကသိုလ်(မန္တလေး)-၂၀၁၆-၂၀၂၃.jpg"
   },
   {
     "id": 4,
     "year": 2025,
     "category": "library",
     "title": "အခမ်းအနား",
-    "image": "/images/gallery4.jpg"
+    "image": "src/assets/စာကြည့်တိုက်.jpg"
   },
   {
     "id": 5,
     "year": 2024,
     "category": "donations",
     "title": "ကျောင်းလှုပ်ရှားမှု",
-    "image": "/images/gallery5.jpg"
+    "image": "src/assets/ကျောင်းများ-ဖောင်ဒေးရှင်းမှစာအုပ်လှူဒါန်းခြင်း.jpg"
   },
-   {
+  {
     "id": 6,
     "year": 2024,
     "category": "donations",
     "title": "ကျောင်းလှုပ်ရှားမှု",
-    "image": "/images/gallery5.jpg"
-  },
-    {
-        "id": 7,
-        "year": 2024,
-        "category": "donations",
-        "title": "ကျောင်းလှုပ်ရှားမှု",
-        "image": "/images/gallery5.jpg"
-    },
-  {
-        "id": 8,
-        "year": 2024,
-        "category": "donations",
-        "title": "ကျောင်းလှုပ်ရှားမှု",
-        "image": "src/assets/1.jpg"
+    "image": "src/assets/ကျောင်းများတွင်စာအုပ်လှူဒါန်းခြင်း.jpg"
   },
   {
-     "id": 9,
-      "year": 2024,
-      "category": "donations",
-      "title": "ကျောင်းလှုပ်ရှားမှု",
-      "image": "src/assets/0-02-06-36d50a52a6da980529c2ee8999116c3f808a05d96d5022088b7b763b4adbfe66_68a2e5f7b67a5911.jpg"
+    "id": 7,
+    "year": 2024,
+    "category": "donations",
+    "title": "ကျောင်းလှုပ်ရှားမှု",
+    "image": "src/assets/စာအုပ်လှူဒါန်းခြင်းမှတ်တမ်းတင်.jpg"
+  },
+  {
+    "id": 8,
+    "year": 2024,
+    "category": "donations",
+    "title": "ကျောင်းလှုပ်ရှားမှု",
+    "image": "src/assets/1.jpg"
+  },
+  {
+    "id": 9,
+    "year": 2024,
+    "category": "donations",
+    "title": "ကျောင်းလှုပ်ရှားမှု",
+    "image": "src/assets/1761793956282752.jpg"
   },
   {
     "id": 10,
-      "year": 2023,
-      "category": "library",
-      "title": "အခမ်းအနား",
-      "image": "src/assets/ဖွင့်ပွဲ.jpg"
+    "year": 2023,
+    "category": "library",
+    "title": "အခမ်းအနား",
+    "image": "src/assets/ဖွင့်ပွဲ.jpg"
   },
   {
     "id": 11,
-      "year": 2019,
-      "category": "grudates",
-      "title": "ပညာရေးလှုပ်ရှားမှု",
-      "image": "src/assets/ayemyamon/နိုင်ငံခြားဘာသာတက္ကသိုလ်/ayemyamon-နိုင်ငံခြားဘာသာတက္ကသိုလ်-၂၀၁၆-၂၀၁၉.jpg"
+    "year": 2019,
+    "category": "grudates",
+    "title": "ပညာရေးလှုပ်ရှားမှု",
+    "image": "src/assets/ayemyamon/နိုင်ငံခြားဘာသာတက္ကသိုလ်/ayemyamon-နိုင်ငံခြားဘာသာတက္ကသိုလ်-၂၀၁၆-၂၀၁၉.jpg"
   },
   {
     "id": 12,
-      "year": 2024,
-      "category": "grudates",
-      "title": "ပညာရေးလှုပ်ရှားမှု",
-      "image": "src/assets/aunghtaymyint-ပညာရေးတက္ကသိုလ်(စစ်ကိုင်း)-၂၀၁၈-၂၀၂၄.jpg"
+    "year": 2024,
+    "category": "grudates",
+    "title": "ပညာရေးလှုပ်ရှားမှု",
+    "image": "src/assets/aunghtaymyint-ပညာရေးတက္ကသိုလ်(စစ်ကိုင်း)-၂၀၁၈-၂၀၂၄.jpg"
   },
   {
     "id": 13,
-      "year": 2024,
-      "category": "grudates",
-      "title": "ပညာရေးလှုပ်ရှားမှု",
-      "image": "src/assets/aungkyawkyaw-မန္တလာတက္ကသိုလ်(သင်္ချာ)-၂၀၁၈-၂၀၂၄.jpg"
+    "year": 2024,
+    "category": "grudates",
+    "title": "ပညာရေးလှုပ်ရှားမှု",
+    "image": "src/assets/aungkyawkyaw-မန္တလာတက္ကသိုလ်(သင်္ချာ)-၂၀၁၈-၂၀၂၄.jpg"
   },
   {
     "id": 14,
-      "year": 2022,
-      "category": "grudates",
-      "title": "ပညာရေးလှုပ်ရှားမှု",
-      "image": "src/assets/ayethinzarkhaing-တိုင်းရင်းဆေးတက္ကသိုလ် (မန္တလေး)-၂၀၁၆-၂၀၂၂.jpg"
+    "year": 2022,
+    "category": "grudates",
+    "title": "ပညာရေးလှုပ်ရှားမှု",
+    "image": "src/assets/ayethinzarkhaing-တိုင်းရင်းဆေးတက္ကသိုလ် (မန္တလေး)-၂၀၁၆-၂၀၂၂.jpg"
   },
   {
     "id": 15,
-      "year": 2019,
-      "category": "grudates",
-      "title": "ပညာရေးလှုပ်ရှားမှု",
-      "image": "src/assets/htayhtayhlaing-နိုင်ငံခြားဘာသာတက္ကသိုလ်-၂၀၁၆-၂၀၁၉.jpg"
+    "year": 2019,
+    "category": "grudates",
+    "title": "ပညာရေးလှုပ်ရှားမှု",
+    "image": "src/assets/htayhtayhlaing-နိုင်ငံခြားဘာသာတက္ကသိုလ်-၂၀၁၆-၂၀၁၉.jpg"
   },
   {
     "id": 16,
-      "year": 2023,
-      "category": "grudates",
-      "title": "ပညာရေးလှုပ်ရှားမှု",
-      "image": "src/assets/mohmohmaung-တိုင်းရင်းဆေးတက္ကသိုလ်(မန္တလေး)-၂၀၂၈-၂၀၂၃.jpg"
+    "year": 2023,
+    "category": "grudates",
+    "title": "ပညာရေးလှုပ်ရှားမှု",
+    "image": "src/assets/mohmohmaung-တိုင်းရင်းဆေးတက္ကသိုလ်(မန္တလေး)-၂၀၂၈-၂၀၂၃.jpg"
   },
   {
     "id": 17,
-      "year": 2020,
-      "category": "grudates",
-      "title": "ပညာရေးလှုပ်ရှားမှု",
-      "image": "src/assets/myatmyattun-မန္တလေးတက္ကသိုလ်(မြန်မာစာထူးချွန်)-၂၀၁၆-၂၀၂၀.jpg"
+    "year": 2020,
+    "category": "grudates",
+    "title": "ပညာရေးလှုပ်ရှားမှု",
+    "image": "src/assets/myatmyattun-မန္တလေးတက္ကသိုလ်(မြန်မာစာထူးချွန်)-၂၀၁၆-၂၀၂၀.jpg"
   },
   {
     "id": 18,
-      "year": 2020,
-      "category": "grudates",
-      "title": "ပညာရေးလှုပ်ရှားမှု",
-      "image": "src/assets/nanyawaikhin-ပညာရေးတက္ကသိုလ်(စစ်ကိုင်း)-၂၀၂၈-၂၀၂၀.jpg"
+    "year": 2020,
+    "category": "grudates",
+    "title": "ပညာရေးလှုပ်ရှားမှု",
+    "image": "src/assets/nanyawaikhin-ပညာရေးတက္ကသိုလ်(စစ်ကိုင်း)-၂၀၂၈-၂၀၂၀.jpg"
   },
-   {
+  {
     "id": 19,
-      "year": 2018,
-      "category": "grudates",
-      "title": "ပညာရေးလှုပ်ရှားမှု",
-      "image": "src/assets/nilaraung-ပညာရေးတက္ကသိုလ်(မန္တလေး)-၂၀၁၇-၂၀၁၈.jpg"
+    "year": 2018,
+    "category": "grudates",
+    "title": "ပညာရေးလှုပ်ရှားမှု",
+    "image": "src/assets/nilaraung-ပညာရေးတက္ကသိုလ်(မန္တလေး)-၂၀၁၇-၂၀၁၈.jpg"
   },
-   {
+  {
     "id": 20,
-      "year": 2024,
-      "category": "grudates",
-      "title": "ပညာရေးလှုပ်ရှားမှု",
-      "image": "src/assets/soaksaingnan-ကွန်ပျူတာတက္ကသိုလ်(မန္တလေး)-၂၀၁၇-၂၀၂၄.jpg"
+    "year": 2024,
+    "category": "grudates",
+    "title": "ပညာရေးလှုပ်ရှားမှု",
+    "image": "src/assets/soaksaingnan-ကွန်ပျူတာတက္ကသိုလ်(မန္တလေး)-၂၀၁၇-၂၀၂၄.jpg"
   },
   {
     "id": 21,
-      "year": 2018,
-      "category": "grudates",
-      "title": "ပညာရေးလှုပ်ရှားမှု",
-      "image": "src/assets/thihanaing-ရတနာပုံတက္ကသိုလ်(အင်္ဂလိပ်စာ)-၂၀၁၇-၂၀၁၈.jpg"
+    "year": 2018,
+    "category": "grudates",
+    "title": "ပညာရေးလှုပ်ရှားမှု",
+    "image": "src/assets/thihanaing-ရတနာပုံတက္ကသိုလ်(အင်္ဂလိပ်စာ)-၂၀၁၇-၂၀၁၈.jpg"
   },
   {
     "id": 22,
-      "year": 2019,
-      "category": "grudates",
-      "title": "ပညာရေးလှုပ်ရှားမှု",
-      "image": "src/assets/thuzartun-သမဝါယမတက္ကသိုလ်(စစ်ကိုင်း)-၂၀၁၆-၂၀၁၉.jpg"
+    "year": 2019,
+    "category": "grudates",
+    "title": "ပညာရေးလှုပ်ရှားမှု",
+    "image": "src/assets/thuzartun-သမဝါယမတက္ကသိုလ်(စစ်ကိုင်း)-၂၀၁၆-၂၀၁၉.jpg"
   },
   {
     "id": 23,
-      "year": 2019,
-      "category": "grudates",
-      "title": "ပညာရေးလှုပ်ရှားမှု",
-      "image": "src/assets/tinzarlin-ဆေးဘက်ဆိုင်ရာနည်းတက္ကသိုလ်-၂၀၁၉-၂၀၂၄.jpg"
+    "year": 2019,
+    "category": "grudates",
+    "title": "ပညာရေးလှုပ်ရှားမှု",
+    "image": "src/assets/tinzarlin-ဆေးဘက်ဆိုင်ရာနည်းတက္ကသိုလ်-၂၀၁၉-၂၀၂၄.jpg"
   },
   {
     "id": 24,
-      "year": 2018,
-      "category": "grudates",
-      "title": "ပညာရေးလှုပ်ရှားမှု",
-      "image": "src/assets/zinmarchue-ပညာရေးကောလိပ်(မန္တလေး)-၂၀၁၇-၂၀၁၈.jpg"
+    "year": 2018,
+    "category": "grudates",
+    "title": "ပညာရေးလှုပ်ရှားမှု",
+    "image": "src/assets/zinmarchue-ပညာရေးကောလိပ်(မန္တလေး)-၂၀၁၇-၂၀၁၈.jpg"
   },
   {
     "id": 25,
-      "year": 2023,
-      "category": "grudates",
-      "title": "ပညာရေးလှုပ်ရှားမှု",
-      "image": "src/assets/zwehtet-ဆေးတက္ကသိုလ်(မန္တလေး)-၂၀၁၆-၂၀၂၃.jpg"
+    "year": 2023,
+    "category": "grudates",
+    "title": "ပညာရေးလှုပ်ရှားမှု",
+    "image": "src/assets/zwehtet-ဆေးတက္ကသိုလ်(မန္တလေး)-၂၀၁၆-၂၀၂၃.jpg"
   },
-   {
+  {
     "id": 26,
-      "year": 2025,
-      "category": "library",
-      "title": "ကျောင်းလှုပ်ရှားမှု",
-      "image": "src/assets/ကျောင်းများ-ဖောင်ဒေးရှင်းမှစာအုပ်လှူဒါန်းခြင်း.jpg"
+    "year": 2025,
+    "category": "library",
+    "title": "ကျောင်းလှုပ်ရှားမှု",
+    "image": "src/assets/ကျောင်းများ-ဖောင်ဒေးရှင်းမှစာအုပ်လှူဒါန်းခြင်း.jpg"
   },
-   {
+  {
     "id": 27,
-      "year": 2025,
-      "category": "library",
-      "title": "ကျောင်းလှုပ်ရှားမှု",
-      "image": "src/assets/ကျောင်းများတွင်စာအုပ်လှူဒါန်းခြင်း.jpg"
+    "year": 2025,
+    "category": "library",
+    "title": "ကျောင်းလှုပ်ရှားမှု",
+    "image": "src/assets/ကျောင်းများတွင်စာအုပ်လှူဒါန်းခြင်း.jpg"
   },
   {
     "id": 28,
-      "year": 2025,
-      "category": "library",
-      "title": "စာကြည့်တိုက်",
-      "image": "src/assets/ကလေးစာဖတ်ခန်း.jpg"
+    "year": 2025,
+    "category": "library",
+    "title": "စာကြည့်တိုက်",
+    "image": "src/assets/ကလေးစာဖတ်ခန်း.jpg"
   },
   {
     "id": 29,
-      "year": 2025,
-      "category": "library",
-      "title": "စာကြည့်တိုက်",
-      "image": "src/assets/စာကြည့်တိုက်.jpg"
+    "year": 2025,
+    "category": "library",
+    "title": "စာကြည့်တိုက်",
+    "image": "src/assets/စာကြည့်တိုက်.jpg"
   },
   {
     "id": 30,
-      "year": 2023,
-      "category": "library",
-      "title": "အခမ်းအနား",
-      "image": "src/assets/စာကြည့်တိုက်ဖွင့်ခြင်း.jpg"
+    "year": 2023,
+    "category": "library",
+    "title": "အခမ်းအနား",
+    "image": "src/assets/စာကြည့်တိုက်ဖွင့်ခြင်း.jpg"
   },
   {
     "id": 31,
-      "year": 2023,
-      "category": "library",
-      "title": "အခမ်းအနား",
-      "image": "src/assets/စာကြည့်တိုက်ဖွင့်ပွဲ.jpg"
+    "year": 2023,
+    "category": "library",
+    "title": "အခမ်းအနား",
+    "image": "src/assets/စာကြည့်တိုက်ဖွင့်ပွဲ.jpg"
   },
-   {
+  {
     "id": 32,
-      "year": 2023,
-      "category": "library",
-      "title": "အခမ်းအနား",
-      "image": "src/assets/စာကြည့်တိုက်ဖွင့်ပွဲအခမ်းအနား --.jpg"
+    "year": 2023,
+    "category": "library",
+    "title": "အခမ်းအနား",
+    "image": "src/assets/စာကြည့်တိုက်ဖွင့်ပွဲအခမ်းအနား --.jpg"
   },
-   {
+  {
     "id": 33,
-      "year": 2023,
-      "category": "library",
-      "title": "အခမ်းအနား",
-      "image": "src/assets/စာကြည့်တိုက်ဖွင့်ပွဲအခမ်းအနား.jpg"
+    "year": 2023,
+    "category": "library",
+    "title": "အခမ်းအနား",
+    "image": "src/assets/စာကြည့်တိုက်ဖွင့်ပွဲအခမ်းအနား.jpg"
   },
-   {
+  {
     "id": 34,
-      "year": 2025,
-      "category": "library",
-      "title": "ကျောင်းလှုပ်ရှားမှု",
-      "image": "src/assets/စာအုပ်လှူဒါန်းခြင်း.jpg"
+    "year": 2025,
+    "category": "library",
+    "title": "ကျောင်းလှုပ်ရှားမှု",
+    "image": "src/assets/စာအုပ်လှူဒါန်းခြင်း.jpg"
   },
   {
     "id": 35,
-      "year": 2025,
-      "category": "library",
-      "title": "ကျောင်းလှုပ်ရှားမှု",
-      "image": "src/assets/စာအုပ်လှူဒါန်းခြင်းမှတ်တမ်းတင်.jpg"
+    "year": 2025,
+    "category": "library",
+    "title": "ကျောင်းလှုပ်ရှားမှု",
+    "image": "src/assets/စာအုပ်လှူဒါန်းခြင်းမှတ်တမ်းတင်.jpg"
   },
-   {
+  {
     "id": 36,
-      "year": 2025,
-      "category": "library",
-      "title": "အခမ်းအနား",
-      "image": "src/assets/နဝမအကြိမ်ပညာသင်ဆုပေးအပ်ပွဲ-၂၀၂၅.JPG"
+    "year": 2025,
+    "category": "library",
+    "title": "အခမ်းအနား",
+    "image": "src/assets/နဝမအကြိမ်ပညာသင်ဆုပေးအပ်ပွဲ-၂၀၂၅.JPG"
   },
-   {
+  {
     "id": 37,
-      "year": 2025,
-      "category": "library",
-      "title": "အခမ်းအနား",
-      "image": "src/assets/နာယကကြီး.JPG"
+    "year": 2025,
+    "category": "library",
+    "title": "အခမ်းအနား",
+    "image": "src/assets/နာယကကြီး.JPG"
   },
   {
     "id": 38,
-      "year": 2023,
-      "category": "library",
-      "title": "အခမ်းအနား",
-      "image": "src/assets/ဖောင်ဒေးရှင်းရုံးခန်းနှင့် စာကြည့်တိုက် ဖွင့်ပွဲ.jpg"
+    "year": 2023,
+    "category": "library",
+    "title": "အခမ်းအနား",
+    "image": "src/assets/ဖောင်ဒေးရှင်းရုံးခန်းနှင့် စာကြည့်တိုက် ဖွင့်ပွဲ.jpg"
   },
   {
     "id": 39,
-      "year": 2025,
-      "category": "library",
-      "title": "ကျောင်းလှုပ်ရှားမှု",
-      "image": "src/assets/မှတ်တမ်းတင်ပုံ.jpg"
+    "year": 2025,
+    "category": "library",
+    "title": "ကျောင်းလှုပ်ရှားမှု",
+    "image": "src/assets/မှတ်တမ်းတင်ပုံ.jpg"
   }
- 
 ]

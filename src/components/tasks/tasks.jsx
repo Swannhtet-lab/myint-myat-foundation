@@ -1,16 +1,14 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import './tasks.css';
 import { GraduationCap, BookOpen, ClipboardList } from 'lucide-react';
 
 const Tasks = () => {
   return (
     <section id="tasks" className="tasks-section">
-
-
       <h1>ဆောင်ရွက်ချက်များ</h1>
 
       <div className="tasks-grid">
-
         {/* Card 1 */}
         <div className="task-card">
           <div className="icon-box">
@@ -26,9 +24,9 @@ const Tasks = () => {
             ဗလာစာအုပ်ဒါဇင်ပေါင်း (၁၀,၈၇၀)ကို ထောက်ပံ့လှူဒါန်းခဲ့ပါသည်။
           </p>
 
-          <a href="#" className="task-link">
+          <Link to="/gallery?category=donations" className="task-link">
             ပုံကြည့်ရန် <span>›</span>
-          </a>
+          </Link>
         </div>
 
         {/* Card 2 */}
@@ -46,9 +44,9 @@ const Tasks = () => {
             ဘွဲ့ရရှိသူ (၂၇) ဦးပေါ်ထွန်းလာပြီဖြစ်ပါသည်။
           </p>
 
-          <a href="#" className="task-link">
+          <Link to="/gallery?category=schoolarship" className="task-link">
             ပုံကြည့်ရန် <span>›</span>
-          </a>
+          </Link>
         </div>
 
         {/* Card 3 */}
@@ -65,11 +63,10 @@ const Tasks = () => {
             စာကြည့်တိုက်တစ်ခုကို ၂၀၂၀ ခုနှစ်တွင် တည်ထောင်ဖွင့်လှစ်ထားရှိပါသည်။
           </p>
 
-          <a href="#" className="task-link">
+          <Link to="/gallery?category=library" className="task-link">
             ပုံကြည့်ရန် <span>›</span>
-          </a>
+          </Link>
         </div>
-
       </div>
     </section>
   );

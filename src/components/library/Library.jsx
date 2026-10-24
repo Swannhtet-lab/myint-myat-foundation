@@ -1,5 +1,6 @@
 import React from 'react';
 import './library.css'; 
+import libraryImg from '../../assets/Library.jpg';
 
 const Library = () => {
   return (
@@ -32,15 +33,13 @@ const Library = () => {
           </div>
         </div>
 
-        
         <div className="library-image-wrapper">
           <img 
-            src="assets/library.jpg" 
-           
+            src={libraryImg} 
+            alt="မြင့်မြတ် စာကြည့်တိုက်"
             className="library-img"
           />
         </div>
-
       </div>
     </section>
   );

@@ -1,5 +1,5 @@
 import React from 'react';
-import { Mail, Phone, MapPin } from 'lucide-react';
+import { Mail, Phone, MapPin, Globe } from 'lucide-react';
 import logoImg from '../../assets/logo.png';
 import './footer.css';
 
@@ -28,10 +28,13 @@ const Footer = () => {
                 <div className="brand-name-sub">Empowering Communities</div>
               </div>
             </div>
-            <p className="footer-tagline">Working to improve education, health, and livelihoods across Myanmar.</p>
+            <p className="footer-tagline">
+              "ဖူးပုရစ်တိုင်းပွင့်ရမည် - ပွင့်သောပန်းတိုင်းမွှေးရမည်"<br />
+              Working to improve education and opportunities across Myanmar.
+            </p>
           </div>
 
-          {/* Contact */}
+          {/* Contact - Aligned to Right */}
           <div className="footer-contact">
             <h3 className="footer-contact-title">Contact Us</h3>
             <div className="contact-list">
@@ -39,7 +42,7 @@ const Footer = () => {
                 <span className="icon-box"><MapPin size={18} /></span>
                 <span className="contact-text-sentence">
                   <span className="contact-label">Address - </span>
-                  <span className="contact-value">Yangon, Myanmar</span>
+                  <span className="contact-value">Pyin Oo Lwin, Myanmar</span>
                 </span>
               </div>
               <div className="contact-row">
@@ -57,6 +60,7 @@ const Footer = () => {
                 </span>
               </div>
               <div className="contact-row">
+                <span className="icon-box"><Globe size={18} /></span>
                 <span className="contact-text-sentence">
                   <span className="contact-label">Facebook - </span>
                   <span className="contact-value">Myint Myat Foundation</span>
@@ -70,8 +74,9 @@ const Footer = () => {
         <div className="footer-bottom">
           <span>© {year} Myint Myat Foundation. All rights reserved.</span>
           <span className="footer-mission">Our mission: Empowering education for a brighter future.</span>
-          <a href="https://myintmyatfoundation.org" target="_blank" rel="noopener noreferrer" className="footer-link">Visit our site</a>
-          <span>Built with React + Vite</span>
+          <a href="https://myintmyatfoundation.org" target="_blank" rel="noopener noreferrer" className="footer-link">
+            Visit our site
+          </a>
         </div>
       </div>
     </footer>
