@@ -24,6 +24,8 @@ const nameMap = {
   nyeinmy: 'မငြိမ်းမူ',
   swanhtet: 'မောင်စွမ်းထက်',
   yumarhwe: 'မယူမာထွေး',
+  naytoe: 'မောင်နေတိုး',
+
 };
 
 const toEnglishDigits = (str) =>
