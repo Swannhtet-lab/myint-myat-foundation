@@ -1,5 +1,5 @@
 import React, { Suspense, lazy, useState, useEffect } from 'react';
-import { Routes, Route } from 'react-router-dom';
+import { Routes, Route, useLocation } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 import './App.css';
 import logoImg from './assets/logo.png';
@@ -13,7 +13,6 @@ const Graduates = lazy(() => import('./components/graduates/graduates'));
 const Gallery = lazy(() => import('./components/gallery/gallery'));
 const GalleryPage = lazy(() => import('./components/gallery/AllGalleryPage'));
 const Library = lazy(() => import('./components/library/Library'));
-const footer = lazy(() => import('./components/footer/footer'));
 
 function HomeLayout() {
   const [scrolled, setScrolled] = useState(false);
@@ -143,12 +142,29 @@ function HomeLayout() {
   );
 }
 
+function ScrollToTop() {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo({
+      top: 0,
+      left: 0,
+      behavior: 'instant',
+    });
+  }, [pathname]);
+
+  return null;
+}
+
 function App() {
   return (
-    <Routes>
-      <Route path="/" element={<HomeLayout />} />
-      <Route path="/gallery" element={<GalleryPage />} />
-    </Routes>
+    <>
+      <ScrollToTop />
+      <Routes>
+        <Route path="/" element={<HomeLayout />} />
+        <Route path="/gallery" element={<GalleryPage />} />
+      </Routes>
+    </>
   );
 }
 

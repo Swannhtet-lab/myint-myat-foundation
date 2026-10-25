@@ -169,10 +169,10 @@
   },
   {
     "id": 25,
-    "year": 2023,
+    "year": 2025,
     "category": "grudates",
     "title": "ပညာရေးလှုပ်ရှားမှု",
-    "image": "src/assets/zwehtet-ဆေးတက္ကသိုလ်(မန္တလေး)-၂၀၁၆-၂၀၂၃.jpg"
+    "image": "src/assets/linhtetaung - မန္တလေးတက္ကသိုလ်(ရူမ၎ေဒ)-၂၀၁၇-၂၀၂၄.jpg"
   },
   {
     "id": 26,
@@ -285,5 +285,28 @@
     "category": "grudates",
     "title": "ပညာရေးလှုပ်ရှားမှု",
     "image": "src/assets/soaksaingnan-ကွန်ပျူတာတက္ကသိုလ်(မန္တလေး)-၂၀၁၇-၂၀၂၄.jpg"
+  },
+  {
+    "id": 42,
+    "year": 2025,
+    "category": "grudates",
+    "title": "ပညာရေးလှုပ်ရှားမှု",
+    "image": "src/assets/nyeinmu - သူနာပြုတက္ကသိုလ်(မန္တလေး)-၂၀၁၉-၂၀၂၅.jpg"
+  },
+  {
+    "id": 43,
+    "year": 2025,
+    "category": "grudates",
+    "title": "ပညာရေးလှုပ်ရှားမှု",
+    "image": "src/assets/yumarhwe -နည်းပညာတက္ကသိုလ်(မန္တလေး)-၂၀၁၇-၂၀၂၅.jpg"
+  },
+  {
+    "id": 44,
+    "year": 2025,
+    "category": "grudates",
+    "title": "ပညာရေးလှုပ်ရှားမှု",
+    "image": "src/assets/swanhtet-ကွန်ပျူတာတက္ကသိုလ်(မန္တလေး)-၂၀၁၉-၂၀၂၅.jpg"
   }
+  
+
 ]

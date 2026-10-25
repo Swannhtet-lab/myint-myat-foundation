@@ -42,7 +42,7 @@ const Home = () => {
 
           <div className="hero-cta-container">
             <button onClick={() => scrollToSection('initation')} className="hero-btn">
-              Get Started
+              စတင်လေ့လာရန်
               <ChevronRight className="btn-icon" />
             </button>
           </div>

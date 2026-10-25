@@ -58,6 +58,15 @@ function AllGalleryPage() {
   const touchStartXRef = useRef(null);
   const touchStartYRef = useRef(null);
 
+  // Always start at the head/top of the gallery page when opening
+  useEffect(() => {
+    window.scrollTo({
+      top: 0,
+      left: 0,
+      behavior: "instant",
+    });
+  }, []);
+
   // 1. Strictly filter out graduates from the entire gallery page
   const galleryItems = useMemo(() => {
     return galleryData.filter((item) => item.category !== "grudates");
@@ -72,20 +81,6 @@ function AllGalleryPage() {
       }
     });
     return counts;
-  }, [galleryItems]);
-
-  // Dynamic overall stats for Hero Banner
-  const heroStats = useMemo(() => {
-    const allYears = galleryItems.map((item) => item.year).filter(Boolean);
-    const minYear = allYears.length ? Math.min(...allYears) : 2023;
-    const maxYear = allYears.length ? Math.max(...allYears) : 2025;
-    const distinctCats = new Set(galleryItems.map((item) => item.category)).size;
-
-    return {
-      totalPhotos: galleryItems.length,
-      yearSpan: `${toBurmeseNumber(minYear)} - ${toBurmeseNumber(maxYear)}`,
-      categoriesCount: distinctCats,
-    };
   }, [galleryItems]);
 
   // Filter items by category
@@ -348,7 +343,7 @@ function AllGalleryPage() {
             aria-label="Back to home page"
           >
             <ArrowLeft size={18} className="back-icon" />
-            <span>ပင်မစာမျက်နှာသို့ (Home)</span>
+            <span>ပင်မစာမျက်နှာသို့</span>
           </button>
 
           <div className="gallery-nav-brand">
@@ -372,27 +367,6 @@ function AllGalleryPage() {
           <h1 className="gallery-hero-title">
             လူမှုအကျိုးပြု လှုပ်ရှားမှု ဓာတ်ပုံမှတ်တမ်းများ
           </h1>
-          <p className="gallery-hero-desc">
-            မြင့်မြတ်ပညာရေးဖောင်ဒေးရှင်း၏ စာသင်ကျောင်းများသို့ စာအုပ်လှူဒါန်းမှုများ၊
-            ပညာသင်ဆု ချီးမြှင့်ပွဲများနှင့် စာကြည့်တိုက် ဖွင့်ပွဲ အခမ်းအနား မှတ်တမ်းဓာတ်ပုံများကို
-            အချိန်မှတ်တမ်း timeline ဖြင့် စနစ်တကျ မှတ်တမ်းတင်ထားပါသည်
-          </p>
-
-          {/* Dynamic Quick Stats */}
-          <div className="gallery-stats-row">
-            <div className="gallery-stat-pill">
-              <span className="stat-label">စုစုပေါင်း ဓာတ်ပုံ</span>
-              <span className="stat-value">{toBurmeseNumber(heroStats.totalPhotos)} ပုံ</span>
-            </div>
-            <div className="gallery-stat-pill">
-              <span className="stat-label">မှတ်တမ်းတင် ခုနှစ်များ</span>
-              <span className="stat-value">{heroStats.yearSpan}</span>
-            </div>
-            <div className="gallery-stat-pill">
-              <span className="stat-label">လှုပ်ရှားမှု ကဏ္ဍ</span>
-              <span className="stat-value">{toBurmeseNumber(heroStats.categoriesCount)} ခု</span>
-            </div>
-          </div>
         </div>
       </section>
 
@@ -744,11 +718,7 @@ function AllGalleryPage() {
                   {toBurmeseNumber(lightboxIndex + 1)} / {toBurmeseNumber(displayItems.length)} ပုံ
                 </span>
               </div>
-
-              <div className="lightbox-hint-pill">
-                <span>ESC ဖြင့် ပိတ်နိုင်ပါသည်</span>
-              </div>
-
+              
               <button
                 className="lightbox-close-btn"
                 type="button"

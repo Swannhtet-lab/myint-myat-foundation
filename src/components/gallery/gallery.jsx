@@ -17,7 +17,6 @@ const Gallery = () => {
   return (
     <section id="gallery" className="gallery-section">
       <div className="gallery-header">
-        <p className="gallery-label">Gallery</p>
         <h2>လှုပ်ရှားမှု မှတ်တမ်းဓာတ်ပုံများ</h2>
       </div>
 
@@ -30,8 +29,14 @@ const Gallery = () => {
       </div>
 
       <div className="gallery-actions">
-        <Link to="/gallery" className="gallery-button">
-          ဓာတ်ပုံမှတ်တမ်းများ အားလုံးကြည့်ရန် (View All Gallery)
+        <Link
+          to="/gallery"
+          className="gallery-button"
+          onClick={() => {
+            window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+          }}
+        >
+          ဓာတ်ပုံမှတ်တမ်းများ အားလုံးကြည့်ရန်
         </Link>
       </div>
     </section>
