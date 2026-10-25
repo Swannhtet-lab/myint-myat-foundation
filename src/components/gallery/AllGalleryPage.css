@@ -381,11 +381,13 @@
    LEFT TIMELINE BAR (STICKY SIDEBAR)
    ========================================= */
 .timeline-sidebar {
-  width: 285px;
+  width: 290px;
   flex-shrink: 0;
   position: sticky;
-  top: 92px;
-  z-index: 20;
+  top: 86px;
+  align-self: flex-start;
+  height: fit-content;
+  z-index: 30;
 }
 
 .timeline-sidebar-card {
@@ -394,6 +396,9 @@
   border-radius: 20px;
   padding: 22px 18px;
   box-shadow: var(--gal-shadow-md);
+  max-height: calc(100vh - 105px);
+  overflow-y: auto;
+  scrollbar-width: thin;
 }
 
 .timeline-sidebar-header {
@@ -1316,7 +1321,7 @@
    RESPONSIVE MEDIA QUERIES
    ========================================= */
 
-@media (max-width: 1024px) {
+@media (max-width: 860px) {
   .timeline-sidebar {
     display: none;
   }

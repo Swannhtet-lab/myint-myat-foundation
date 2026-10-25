@@ -1,5 +1,5 @@
 import React, { useMemo } from 'react';
-import { GraduationCap, Award, Users, BookOpen } from 'lucide-react';
+import { GraduationCap } from 'lucide-react';
 import galleryData from '../../data/data.json';
 import { getAssetUrl } from '../../utils/imageLoader';
 import './graduates.css';
@@ -22,6 +22,9 @@ const nameMap = {
   zwehtet: 'ဇွဲထက်',
 };
 
+const toEnglishDigits = (str) =>
+  str ? str.replace(/[၀-၉]/g, (d) => '၀၁၂၃၄၅၆၇၈၉'.indexOf(d)) : '';
+
 const Graduates = () => {
   // Parse all graduate entries from data.json
   const graduateList = useMemo(() => {
@@ -33,13 +36,20 @@ const Graduates = () => {
         const rawName = parts[0]?.toLowerCase() || '';
         const mmName = nameMap[rawName] || parts[0];
         const university = parts[1] || 'တက္ကသိုလ်';
-        const batchYears = parts.slice(2).join('-') || `${item.year} ခုနှစ်`;
+
+        const match = filename.match(/([၀-၉]{4})\s*-\s*([၀-၉]{4})/);
+        let academicYears = '';
+        if (match) {
+          academicYears = `${toEnglishDigits(match[1])}-${toEnglishDigits(match[2])}`;
+        } else if (item.year) {
+          academicYears = String(item.year);
+        }
 
         return {
           ...item,
           mmName,
           university,
-          batchYears,
+          academicYears,
         };
       });
   }, []);
@@ -64,30 +74,10 @@ const Graduates = () => {
           </p>
         </div>
 
-        {/* Stats Row */}
-        <div className="graduates-stats">
-          <div className="stat-card">
-            <Users className="stat-icon" size={24} />
-            <div className="stat-value">၉၈ +</div>
-            <div className="stat-label">ပညာသင်ဆုရရှိသူများ</div>
-          </div>
-          <div className="stat-card">
-            <Award className="stat-icon" size={24} />
-            <div className="stat-value">၂၇ +</div>
-            <div className="stat-label">အောင်မြင်စွာ ဘွဲ့ရရှိသူများ</div>
-          </div>
-          <div className="stat-card">
-            <BookOpen className="stat-icon" size={24} />
-            <div className="stat-value">၁၅ +</div>
-            <div className="stat-label">အထူးပြု တက္ကသိုလ်ကဏ္ဍများ</div>
-          </div>
-        </div>
-
-        {/* Graduates Grid */}
+        {/* Graduates Grid (Top 3 stats cards removed, Year removed from cards) */}
         <div className="graduates-grid">
           {graduateList.map((student) => (
             <div className="graduate-card" key={student.id}>
-              <div className="graduate-year-tag">{student.year}</div>
               <div className="graduate-image-wrapper">
                 <img
                   src={getAssetUrl(student.image)}
@@ -99,11 +89,13 @@ const Graduates = () => {
 
               <div className="graduate-info">
                 <h3 className="graduate-name">{student.mmName}</h3>
+                {student.academicYears && (
+                  <span className="graduate-years">{student.academicYears}</span>
+                )}
                 <p className="graduate-university">
                   <GraduationCap size={16} className="uni-icon" />
                   <span>{student.university}</span>
                 </p>
-                <span className="graduate-batch">{student.batchYears}</span>
               </div>
             </div>
           ))}

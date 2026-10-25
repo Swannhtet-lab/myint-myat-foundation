@@ -40,7 +40,7 @@
   border-radius: 9999px;
 }
 
-/* Footer Main Grid: Brand on Left, Contact on Right */
+/* Footer Main Grid: Contact on Left, Brand on Right */
 .footer-grid {
   display: flex;
   flex-direction: column;
@@ -56,35 +56,79 @@
     gap: 4rem;
   }
 
-  .footer-brand {
-    flex: 1;
+  /* Contact Section - Positioned on the Left */
+  .footer-contact {
+    flex: 1.1;
     max-width: 480px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
     text-align: left;
   }
 
-  /* Contact Information Moved to the Right */
-  .footer-contact {
+  /* Brand Section - Positioned on the Right */
+  .footer-brand {
     flex: 1;
     max-width: 460px;
-    margin-left: auto;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-end;
+    text-align: left;
   }
+}
 
-  .footer-contact-title {
-    text-align: right;
-    width: 100%;
-  }
+/* Contact Block */
+.footer-contact-title {
+  color: #ffffff;
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
 
-  .contact-list {
-    align-items: flex-end;
-    width: 100%;
-  }
+.contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  width: 100%;
+}
 
-  .contact-row {
-    justify-content: flex-end;
-  }
+.contact-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  max-width: 440px;
+}
+
+.footer-section .icon-box {
+  width: 2.2rem;
+  height: 2.2rem;
+  background-color: rgba(13, 148, 136, 0.15);
+  color: #14b8a6;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.contact-text-sentence {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  font-size: 0.95rem;
+  gap: 16px;
+}
+
+.contact-label {
+  font-weight: 700;
+  color: #ffffff;
+  white-space: nowrap;
+}
+
+.contact-value {
+  color: #cbd5e1;
+  text-align: right;
+  margin-left: auto;
 }
 
 /* Brand */
@@ -133,56 +177,6 @@
   font-size: 0.95rem;
   line-height: 1.7;
   margin: 0;
-}
-
-/* Contact Block */
-.footer-contact-title {
-  color: #ffffff;
-  font-size: 1.25rem;
-  font-weight: 700;
-  margin-bottom: 1.5rem;
-}
-
-.contact-list {
-  display: flex;
-  flex-direction: column;
-  gap: 1.15rem;
-}
-
-.contact-row {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.footer-section .icon-box {
-  width: 2.2rem;
-  height: 2.2rem;
-  background-color: rgba(13, 148, 136, 0.15);
-  color: #14b8a6;
-  border-radius: 0.5rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
-
-.contact-text-sentence {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 0.95rem;
-  color: #f1f5f9;
-  flex-wrap: wrap;
-}
-
-.contact-label {
-  font-weight: 700;
-  color: #ffffff;
-}
-
-.contact-value {
-  color: #cbd5e1;
 }
 
 /* Bottom Bar */

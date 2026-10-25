@@ -18,7 +18,7 @@ html {
   width: 100%;
   min-height: 100%;
   overflow-y: scroll;
-  overflow-x: hidden;
+  overflow-x: clip;
   scroll-behavior: smooth;
 }
 
@@ -28,7 +28,7 @@ body {
   width: 100%;
   min-height: 100%;
   background-color: #f8fafc;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 .App {
@@ -156,12 +156,39 @@ body {
   font-size: 0.95rem;
   font-weight: 600;
   line-height: 1.5;
-  transition: color 0.2s ease;
+  transition: color 0.3s ease;
   position: relative;
 }
 
 .nav-links a:hover {
   color: var(--primary-teal);
+}
+
+/* Active Link in Navbar */
+.nav-links a.nav-link-active {
+  color: var(--primary-teal);
+  font-weight: 700;
+}
+
+.nav-links a.nav-link-active::after {
+  opacity: 1;
+  transform: scaleX(1);
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background-color: var(--accent-amber);
+  border-radius: 9999px;
+  box-shadow: 0 1px 4px rgba(251, 191, 36, 0.6);
+  transform: scaleX(0);
+  opacity: 0;
+  transform-origin: left;
+  transition: transform 0.3s ease, opacity 0.3s ease;
 }
 
 .nav-mobile-toggle {
@@ -226,6 +253,15 @@ body {
     font-size: 1.05rem;
     border-bottom: 1px solid #f1f5f9;
     display: block;
+    transition: all 0.2s ease;
+  }
+
+  .nav-links.nav-links-mobile-open a.nav-link-active {
+    color: var(--primary-teal);
+    font-weight: 700;
+    background-color: #f0fdfa;
+    border-left: 4px solid var(--accent-amber);
+    padding-left: 12px;
   }
 }
 

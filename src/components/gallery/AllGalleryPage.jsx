@@ -675,18 +675,6 @@ function AllGalleryPage() {
                                   loading="lazy"
                                 />
 
-                                {/* Floating Badges on Top */}
-                                <div className="card-floating-badges">
-                                  <span
-                                    className={`category-badge badge-${item.category}`}
-                                  >
-                                    {details.categoryLabel}
-                                  </span>
-                                  <span className="year-badge">
-                                    {toBurmeseNumber(item.year)}
-                                  </span>
-                                </div>
-
                                 {/* Hover Zoom Overlay */}
                                 <div className="card-hover-overlay">
                                   <span className="hover-action-pill">

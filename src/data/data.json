@@ -271,5 +271,19 @@
     "category": "library",
     "title": "ကျောင်းလှုပ်ရှားမှု",
     "image": "src/assets/မှတ်တမ်းတင်ပုံ.jpg"
+  },
+  {
+    "id": 40,
+    "year": 2018,
+    "category": "library",
+    "title": "ကျောင်းလှုပ်ရှားမှု",
+    "image": "src/assets/မှတ်တမ်းတင်ပုံ.jpg"
+  },
+  {
+    "id": 41,
+    "year": 2024,
+    "category": "grudates",
+    "title": "ပညာရေးလှုပ်ရှားမှု",
+    "image": "src/assets/soaksaingnan-ကွန်ပျူတာတက္ကသိုလ်(မန္တလေး)-၂၀၁၇-၂၀၂၄.jpg"
   }
 ]

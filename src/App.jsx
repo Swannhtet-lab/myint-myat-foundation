@@ -13,17 +13,38 @@ const Graduates = lazy(() => import('./components/graduates/graduates'));
 const Gallery = lazy(() => import('./components/gallery/gallery'));
 const GalleryPage = lazy(() => import('./components/gallery/AllGalleryPage'));
 const Library = lazy(() => import('./components/library/Library'));
+const footer = lazy(() => import('./components/footer/footer'));
 
 function HomeLayout() {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const [activeSection, setActiveSection] = useState('');
 
   useEffect(() => {
     const handleScroll = () => {
       setScrolled(window.scrollY > 20);
+
+      const sections = ['initation', 'tasks', 'goal', 'graduates', 'library', 'gallery', 'footer'];
+      const activeLine = window.scrollY + 140;
+
+      let current = '';
+      for (const id of sections) {
+        const el = document.getElementById(id);
+        if (el && el.offsetTop <= activeLine) {
+          current = id;
+        }
+      }
+
+      const isAtPageBottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+      if (isAtPageBottom) {
+        current = 'footer';
+      }
+
+      setActiveSection(current);
     };
+
     handleScroll();
-    window.addEventListener('scroll', handleScroll);
+    window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
@@ -31,7 +52,7 @@ function HomeLayout() {
     <div className="App">
       <header className={`navbar ${scrolled ? 'navbar-scrolled' : ''}`}>
         <div className="nav-container">
-          <a className="nav-brand" href="#home" onClick={() => setMenuOpen(false)}>
+          <a className="nav-brand" href="#home" onClick={() => { setActiveSection(''); setMenuOpen(false); }}>
             <span className="nav-logo-wrapper">
               <img className="nav-logo-img" src={logoImg} alt="Myanmar Myat Foundation logo" />
             </span>
@@ -51,12 +72,55 @@ function HomeLayout() {
           </button>
 
           <nav className={`nav-links ${menuOpen ? 'nav-links-mobile-open' : ''}`}>
-            <a href="#initation" onClick={() => setMenuOpen(false)}>ဖြစ်ပေါ်လာပုံ</a>
-            <a href="#tasks" onClick={() => setMenuOpen(false)}>ဆောင်ရွက်ချက်များ</a>
-            <a href="#goal" onClick={() => setMenuOpen(false)}>ရည်ရွယ်ချက်များ</a>
-            <a href="#graduates" onClick={() => setMenuOpen(false)}>ဘွဲ့ရများ</a>
-            <a href="#library" onClick={() => setMenuOpen(false)}>စာကြည့်တိုက်</a>
-            <a href="#gallery" onClick={() => setMenuOpen(false)}>ဓာတ်ပုံများ</a>
+            <a 
+              href="#initation" 
+              className={activeSection === 'initation' ? 'nav-link-active' : ''} 
+              onClick={() => { setActiveSection('initation'); setMenuOpen(false); }}
+            >
+              ဖြစ်ပေါ်လာပုံ
+            </a>
+            <a 
+              href="#tasks" 
+              className={activeSection === 'tasks' ? 'nav-link-active' : ''} 
+              onClick={() => { setActiveSection('tasks'); setMenuOpen(false); }}
+            >
+              ဆောင်ရွက်ချက်များ
+            </a>
+            <a 
+              href="#goal" 
+              className={activeSection === 'goal' ? 'nav-link-active' : ''} 
+              onClick={() => { setActiveSection('goal'); setMenuOpen(false); }}
+            >
+              ရည်ရွယ်ချက်များ
+            </a>
+            <a 
+              href="#graduates" 
+              className={activeSection === 'graduates' ? 'nav-link-active' : ''} 
+              onClick={() => { setActiveSection('graduates'); setMenuOpen(false); }}
+            >
+              ဘွဲ့ရများ
+            </a>
+            <a 
+              href="#library" 
+              className={activeSection === 'library' ? 'nav-link-active' : ''} 
+              onClick={() => { setActiveSection('library'); setMenuOpen(false); }}
+            >
+              စာကြည့်တိုက်
+            </a>
+            <a 
+              href="#gallery" 
+              className={activeSection === 'gallery' ? 'nav-link-active' : ''} 
+              onClick={() => { setActiveSection('gallery'); setMenuOpen(false); }}
+            >
+              ဓာတ်ပုံများ
+            </a>
+             <a 
+              href="#footer" 
+              className={activeSection === 'footer' ? 'nav-link-active' : ''} 
+              onClick={() => { setActiveSection('footer'); setMenuOpen(false); }}
+            >
+              ဆက်သွယ်ရန်
+            </a>
           </nav>
         </div>
       </header>
@@ -70,6 +134,7 @@ function HomeLayout() {
           <Graduates />
           <Library />
           <Gallery />
+
         </Suspense>
       </main>
 

@@ -26,7 +26,7 @@ html {
   width: 100%;
   min-height: 100%;
   overflow-y: scroll; /* Native scrollbar on window; prevents layout shifts */
-  overflow-x: hidden;
+  overflow-x: clip;
   scroll-behavior: smooth;
 }
 
@@ -37,7 +37,7 @@ body {
   min-height: 100%;
   background-color: #f8fafc;
   color: #1e293b;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 #root {
