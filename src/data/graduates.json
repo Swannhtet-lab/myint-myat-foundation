@@ -1,0 +1,209 @@
+[ 
+{
+    "id": 1,
+    "category": "grudates",
+    "name": "မောင်ဇွဲထက်",
+    "start_year": 2016 ,
+    "finish_year": 2023,
+    "university": "ဆေးတက္ကသိုလ်(မန္တလေး)",
+    "image": "src/assets/Photos_Graduates/zwehtet-ဆေးတက္ကသိုလ်(မန္တလေး)-၂၀၁၆-၂၀၂၃.jpg"
+},
+{
+    "id": 2,
+    "category": "grudates",
+    "name": "မောင်အောင်ဌေးမြင့်",
+    "start_year": 2018,
+    "finish_year": 2024,
+    "university": "ပညာရေးတက္ကသိုလ် (စစ်ကိုင်း)",
+    "image": "src/assets/Photos_Graduates/aunghtaymyint-ပညာရေးတက္ကသိုလ်(စစ်ကိုင်း)-၂၀၁၈-၂၀၂၄.jpg"
+},
+
+{
+    "id": 3,
+    "category": "grudates",
+    "name": "မောင်အောင်ကျော်ကျော်",
+    "start_year": 2018,
+    "finish_year": 2024,
+    "university": "မန္တလာတက္ကသိုလ် (သင်္ချာ)",
+    "image": "src/assets/Photos_Graduates/aungkyawkyaw-မန္တလာတက္ကသိုလ်(သင်္ချာ)-၂၀၁၈-၂၀၂၄.jpg"
+},
+{
+   "id": 4,
+    "category": "grudates",
+    "name": "မအေးမြမွန်",
+    "start_year": 2016 ,
+    "finish_year": 2019,
+    "university": "နိုင်ငံခြားဘာသာတက္ကသိုလ်",
+    "image": "src/assets/Photos_Graduates/ayemyamon-နိုင်ငံခြားဘာသာတက္ကသိုလ်-၂၀၁၆-၂၀၁၉.jpg"
+},
+{
+    "id": 5,
+    "category": "grudates",
+    "name": "မအေးသဉ္ဇာခိုင်",
+    "start_year": 2016,
+    "finish_year": 2022,
+    "university": "တိုင်းရင်းဆေးတက္ကသိုလ် (မန္တလေး)",
+    "image": "src/assets/Photos_Graduates/ayethinzarkhaing-တိုင်းရင်းဆေးတက္ကသိုလ် (မန္တလေး)-၂၀၁၆-၂၀၂၂.jpg"
+},
+{
+    "id": 6,
+    "category": "grudates",
+    "name": "မဌေးဌေးလှိုင်",
+    "start_year": 2016 ,
+    "finish_year": 2019,
+    "university": "နိုင်ငံခြားဘာသာတက္ကသိုလ်",
+    "image": "src/assets/Photos_Graduates/htayhtayhlaing-နိုင်ငံခြားဘာသာတက္ကသိုလ်-၂၀၁၆-၂၀၁၉.jpg"
+},
+{
+    "id": 7,
+    "category": "grudates",
+    "name": "မောင်လင်းထက်အောင်",
+    "start_year": 2017,
+    "finish_year": 2024,
+    "university": "မန္တလေးတက္ကသိုလ် (ရူပ‌ဗေဒ)",
+    "image": "src/assets/Photos_Graduates/linhtetaung-မန္တလေးတက္ကသိုလ်(ရူမ၎ေဒ)-၂၀၁၇-၂၀၂၄.jpg"
+},
+{
+    "id": 8,
+    "category": "grudates",
+    "name": "မမို့မို့မောင်",
+    "start_year": 2018 ,
+    "finish_year": 2023,
+    "university": "တိုင်းရင်းဆေးတက္ကသိုလ် (မန္တလေး)",
+    "image": "src/assets/Photos_Graduates/mohmohmaung-တိုင်းရင်းဆေးတက္ကသိုလ်(မန္တလေး)-၂၀၂၈-၂၀၂၃.jpg"
+},
+{
+    "id": 9,
+    "category": "grudates",
+    "name": "မမြတ်မြတ်ထွန်း",
+    "start_year": 2016 ,
+    "finish_year": 2020,
+    "university": "မန္တလေးတက္ကသိုလ် (မြန်မာစာထူးချွန်)",
+    "image": "src/assets/Photos_Graduates/myatmyattun-မန္တလေးတက္ကသိုလ်(မြန်မာစာထူးချွန်)-၂၀၁၆-၂၀၂၀.jpg"
+},
+{
+    "id": 10,
+    "category": "grudates",
+    "name": "မနန်းရဝေခင်",
+    "start_year": 2018 ,
+    "finish_year": 2020,
+    "university": "ပညာရေးတက္ကသိုလ် (စစ်ကိုင်း)",
+    "image": "src/assets/Photos_Graduates/nanyawaikhin-ပညာရေးတက္ကသိုလ်(စစ်ကိုင်း)-၂၀၂၈-၂၀၂၀.jpg"
+},
+{
+    "id": 11,
+    "category": "grudates",
+    "name": "မနီလာအောင်",
+    "start_year": 2017,
+    "finish_year": 2018,
+    "university": "ပညာရေးတက္ကသိုလ် (မန္တလေး)",
+    "image": "src/assets/Photos_Graduates/nilaraung-ပညာရေးတက္ကသိုလ်(မန္တလေး)-၂၀၁၇-၂၀၁၈.jpg"
+},
+{
+    "id": 12,
+    "category": "grudates",
+    "name": "မငြိမ်းမူ",
+    "start_year": 2019 ,
+    "finish_year": 2025,
+    "university": "သူနာပြုတက္ကသိုလ် (မန္တလေး)",
+    "image": "src/assets/Photos_Graduates/nyeinmu-သူနာပြုတက္ကသိုလ်(မန္တလေး)-၂၀၁၉-၂၀၂၅.jpg"
+},
+
+{
+    "id": 13,
+    "category": "grudates",
+    "name": "မဆွတ်ဆိုင်းနန်",
+    "start_year": 2017 ,
+    "finish_year": 2024,
+    "university": "ကွန်ပျူတာတက္ကသိုလ် (မန္တလေး)",
+    "image": "src/assets/Photos_Graduates/soaksaingnan-ကွန်ပျူတာတက္ကသိုလ်(မန္တလေး)-၂၀၁၇-၂၀၂၄.jpg"
+},
+{
+   "id": 14,
+    "category": "grudates",
+    "name": "မောင်စွမ်းထက်",
+    "start_year": 2019 ,
+    "finish_year": 2025,
+    "university": "ကွန်ပျူတာတက္ကသိုလ် (မန္တလေး)",
+    "image": "src/assets/Photos_Graduates/swanhtet-ကွန်ပျူတာတက္ကသိုလ်(မန္တလေး)-၂၀၁၉-၂၀၂၅.jpg"
+},
+
+{
+    "id": 15,
+    "category": "grudates",
+    "name": "မောင်သီဟအောင်",
+    "start_year": 2017 ,
+    "finish_year": 2018,
+    "university": "ရတနာပုံတက္ကသိုလ် (အင်္ဂလိပ်စာ)",
+    "image": "src/assets/Photos_Graduates/thihanaing-ရတနာပုံတက္ကသိုလ်(အင်္ဂလိပ်စာ)-၂၀၁၇-၂၀၁၈.jpg"
+},
+{
+    "id": 16,
+    "category": "grudates",
+    "name": "မသူဇာထွန်း",
+    "start_year": 2016 ,
+    "finish_year": 2019,
+    "university": "သမဝါယမတက္ကသိုလ် (စစ်ကိုင်း)",
+    "image": "src/assets/Photos_Graduates/thuzartun-သမဝါယမတက္ကသိုလ်(စစ်ကိုင်း)-၂၀၁၆-၂၀၁၉.jpg"
+},
+{
+    "id": 17,
+    "category": "grudates",
+    "name": "မတင်ဇာလင်း",
+    "start_year": 2019 ,
+    "finish_year": 2024,
+    "university": "ဆေးဘက်ဆိုင်ရာနည်းပညာတက္ကသိုလ်",
+    "image": "src/assets/Photos_Graduates/tinzarlin-ဆေးဘက်ဆိုင်ရာနည်းတက္ကသိုလ်-၂၀၁၉-၂၀၂၄.jpg"
+},
+{
+    "id": 18,
+    "category": "grudates",
+    "name": "မယုမာထွေး",
+    "start_year": 2017 ,
+    "finish_year": 2025,
+    "university": "နည်းပညာတက္ကသိုလ် (မန္တလေး)",
+    "image": "src/assets/Photos_Graduates/yumarhwe-နည်းပညာတက္ကသိုလ်(မန္တလေး)-၂၀၁၇-၂၀၂၅.jpg"
+},
+{
+    "id": 19,
+    "category": "grudates",
+    "name": "မဇင်မာခြူး",
+    "start_year": 2017 ,
+    "finish_year": 2018,
+    "university": "ပညာရေးကောလိပ် (မန္တလေး)",
+    "image": "src/assets/Photos_Graduates/zinmarchue-ပညာရေးကောလိပ်(မန္တလေး)-၂၀၁၇-၂၀၁၈.jpg"
+},
+{
+    "id": 20,
+    "category": "grudates",
+    "name": "မဆွေဆွေဆင့်",
+    "start_year": 2019 ,
+    "finish_year": 2024,
+    "university": "ဆေးဝါးတက္ကသိုလ်",
+    "image": "src/assets/Photos_Graduates/ဆွေဆွေဆင့်_ဆေးဝါးတက္ကသိုလ်_၂၀၁၉-၂၀၂၄.jpg"
+},{
+    "id": 21,
+    "category": "grudates",
+    "name": "မဆုထက်ရွှေရည်",
+    "start_year": 2019 ,
+    "finish_year": 2024,
+    "university": "တိုင်းရင်းဆေးတက္ကသိုလ်",
+    "image": "src/assets/Photos_Graduates/ဆုထက်ရွှေရည်_တိုင်းရင်းဆေးတက္ကသိုလ်_၂၀၁၉-၂၀၂၄.jpg"
+},{
+    "id": 22,
+    "category": "grudates",
+    "name": "မောင်ရဲထက်ဦး",
+    "start_year": 2019 ,
+    "finish_year": 2024,
+    "university": "သွားဘက်ဆိုင်ရာဆေးတက္ကသိုလ်",
+    "image": "src/assets/Photos_Graduates/ရဲထက်ဦး_သွားဘက်ဆိုင်ရာဆေးတက္ကသိုလ်_၂၀၁၉-၂၀၂၄.jpg"
+},{
+    "id": 23,
+    "category": "grudates",
+    "name": "မအိဇူလှိုင်ဝင်း",
+    "start_year": 2023 ,
+    "finish_year": 2025,
+    "university": "ဆေးဘက်ဆိုင်ရာနည်းတက္ကသိုလ်",
+    "image": "src/assets/Photos_Graduates/အိဇူလှိုင်ဝင်း_ဆေးဘက်ဆိုင်ရာနည်းတက္ကသိုလ်_၂၀၂၃-၂-၂၅.jpg"
+}
+]
