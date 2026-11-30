@@ -1014,6 +1014,24 @@
   border: 1px solid rgba(255, 255, 255, 0.25);
 }
 
+.category-badge.badge-other_activities {
+  background-color: rgba(124, 58, 237, 0.92);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.category-badge.badge-gathering {
+  background-color: rgba(37, 99, 235, 0.92);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.category-badge.badge-fund_donation {
+  background-color: rgba(225, 29, 72, 0.92);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
 .year-badge {
   padding: 4px 10px;
   border-radius: 9999px;

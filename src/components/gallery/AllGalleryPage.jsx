@@ -17,6 +17,8 @@ import {
   Image as ImageIcon,
   RotateCcw,
   Compass,
+  Users,
+  HandHeart,
 } from "lucide-react";
 import galleryData from "../../data/data.json";
 import { getAssetUrl } from "../../utils/imageLoader";
@@ -33,9 +35,12 @@ import "./AllGalleryPage.css";
 
 const CATEGORY_ICONS = {
   all: Layers,
-  donations: Heart,
+  donations: BookOpen,
   schoolarship: Award,
   library: BookOpen,
+  other_activities: Sparkles,
+  gathering: Users,
+  fund_donation: HandHeart,
 };
 
 function AllGalleryPage() {

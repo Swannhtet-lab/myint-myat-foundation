@@ -33,7 +33,7 @@
     "name": "မအေးမြမွန်",
     "start_year": 2016 ,
     "finish_year": 2019,
-    "university": "နိုင်ငံခြားဘာသာတက္ကသိုလ်",
+    "university": "နိုင်ငံခြားဘာသာတက္ကသိုလ် (မန္တလေး)",
     "image": "src/assets/Photos_Graduates/ayemyamon-နိုင်ငံခြားဘာသာတက္ကသိုလ်-၂၀၁၆-၂၀၁၉.jpg"
 },
 {
@@ -51,7 +51,7 @@
     "name": "မဌေးဌေးလှိုင်",
     "start_year": 2016 ,
     "finish_year": 2019,
-    "university": "နိုင်ငံခြားဘာသာတက္ကသိုလ်",
+    "university": "နိုင်ငံခြားဘာသာတက္ကသိုလ် (မန္တလေး)",
     "image": "src/assets/Photos_Graduates/htayhtayhlaing-နိုင်ငံခြားဘာသာတက္ကသိုလ်-၂၀၁၆-၂၀၁၉.jpg"
 },
 {
@@ -131,7 +131,7 @@
 {
     "id": 15,
     "category": "grudates",
-    "name": "မောင်သီဟအောင်",
+    "name": "မောင်သီဟနိုင်",
     "start_year": 2017 ,
     "finish_year": 2018,
     "university": "ရတနာပုံတက္ကသိုလ် (အင်္ဂလိပ်စာ)",
@@ -179,15 +179,15 @@
     "name": "မဆွေဆွေဆင့်",
     "start_year": 2019 ,
     "finish_year": 2024,
-    "university": "ဆေးဝါးတက္ကသိုလ်",
+    "university": "ဆေးဝါးတက္ကသိုလ် (မန္တလေး)",
     "image": "src/assets/Photos_Graduates/ဆွေဆွေဆင့်_ဆေးဝါးတက္ကသိုလ်_၂၀၁၉-၂၀၂၄.jpg"
 },{
     "id": 21,
     "category": "grudates",
-    "name": "မဆုထက်ရွှေရည်",
+    "name": "မစုထက်ရွှေရည်",
     "start_year": 2019 ,
     "finish_year": 2024,
-    "university": "တိုင်းရင်းဆေးတက္ကသိုလ်",
+    "university": "တိုင်းရင်းဆေးတက္ကသိုလ် (မန္တလေး)",
     "image": "src/assets/Photos_Graduates/ဆုထက်ရွှေရည်_တိုင်းရင်းဆေးတက္ကသိုလ်_၂၀၁၉-၂၀၂၄.jpg"
 },{
     "id": 22,
@@ -195,15 +195,33 @@
     "name": "မောင်ရဲထက်ဦး",
     "start_year": 2019 ,
     "finish_year": 2024,
-    "university": "သွားဘက်ဆိုင်ရာဆေးတက္ကသိုလ်",
+    "university": "သွားဘက်ဆိုင်ရာဆေးတက္ကသိုလ် (မန္တလေး)",
     "image": "src/assets/Photos_Graduates/ရဲထက်ဦး_သွားဘက်ဆိုင်ရာဆေးတက္ကသိုလ်_၂၀၁၉-၂၀၂၄.jpg"
 },{
     "id": 23,
     "category": "grudates",
-    "name": "မအိဇူလှိုင်ဝင်း",
+    "name": "မအိဇူလိုင်ဝင်း",
     "start_year": 2023 ,
     "finish_year": 2025,
     "university": "ဆေးဘက်ဆိုင်ရာနည်းတက္ကသိုလ်",
     "image": "src/assets/Photos_Graduates/အိဇူလှိုင်ဝင်း_ဆေးဘက်ဆိုင်ရာနည်းတက္ကသိုလ်_၂၀၂၃-၂-၂၅.jpg"
+},
+{
+    "id": 24,
+    "category": "grudates",
+    "name": "မကြယ်စင်ဖြူ",
+    "start_year": 2019 ,
+    "finish_year": 2024,
+    "university": "စက်မှုလက်မှုသိပ္ပံ (ပြင်ဦးလွင်)",
+    "image": "src/assets/Photos_Graduates/0-02-06-0ac53e1b3f91d76018c31edecea91939d0e854a3ec59e26d80247726d2da7f6f_86c312e140e9ddfa - Copy.jpg"
+},
+{
+    "id": 25,
+    "category": "grudates",
+    "name": "မောင်ကျော်စွာဝင်း",
+    "start_year": 2024 ,
+    "finish_year": 2025,
+    "university": "စီးပွားရေးတက္ကသိုလ် (မိတ္ထီလာ)",
+    "image": "src/assets/Photos_Graduates/0-02-06-0c3d6609a97e8bf7d6d00aba3d4eb2c04d03bced822befb9e279a6e7bc7a2de4_3a38eb5906f23492 - Copy.jpg"
 }
 ]
