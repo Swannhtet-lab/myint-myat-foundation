@@ -44,19 +44,18 @@ export const categoryLabels = {
 };
 
 /**
- * Reads Burmese title, subtitle, and description directly from item data in data.json
+ * Reads Burmese title and description directly from item data in data.json
  */
 export const getItemDisplayDetails = (item) => {
-  if (!item) return { title: "", subtitle: "", description: "", categoryLabel: "", yearText: "", yearNumber: "" };
+  if (!item) return { title: "", description: "", categoryLabel: "", yearText: "", yearNumber: "" };
 
   const categoryLabel = categoryLabels[item.category] || "မှတ်တမ်း";
   const title = item.title || categoryLabel;
-  const subtitle = item.description || item.subtitle || `${toBurmeseNumber(item.year)} ခုနှစ် ${categoryLabel}`;
+  const description = item.description || `${toBurmeseNumber(item.year)} ခုနှစ် ${categoryLabel}`;
 
   return {
     title,
-    subtitle,
-    description: subtitle,
+    description,
     categoryLabel,
     yearText: `${toBurmeseNumber(item.year)} ခုနှစ်`,
     yearNumber: item.year,

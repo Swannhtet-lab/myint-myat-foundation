@@ -5,7 +5,7 @@ import './App.css';
 import logoImg from './assets/logo.png';
 import Footer from './components/footer/footer';
 
-const Home = lazy(() => import('./components/home/home'));
+import Home from './components/home/home';
 const Tasks = lazy(() => import('./components/tasks/tasks'));
 const Iniation = lazy(() => import('./components/initation/initation'));
 const Goal = lazy(() => import('./components/goal/goal'));
@@ -125,8 +125,8 @@ function HomeLayout() {
       </header>
 
       <main>
+        <Home />
         <Suspense fallback={<div className="loading-screen">ခေတ္တစောင့်ဆိုင်းပါ...</div>}>
-          <Home />
           <Iniation />
           <Tasks />
           <Goal />

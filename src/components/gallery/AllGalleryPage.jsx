@@ -665,7 +665,7 @@ function AllGalleryPage() {
 
                               <div className="card-body">
                                 <h3 className="card-title">{details.title}</h3>
-                                <p className="card-subtitle">{details.subtitle}</p>
+                                <p className="card-subtitle">{details.description}</p>
                               </div>
                             </article>
                           );
@@ -789,7 +789,7 @@ function AllGalleryPage() {
                 {currentLightboxDetails.title}
               </h2>
               <p className="lightbox-caption-subtitle">
-                {currentLightboxDetails.subtitle}
+                {currentLightboxDetails.description}
               </p>
             </div>
           </div>

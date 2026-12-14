@@ -2,6 +2,9 @@ import React from 'react';
 import { Award, ChevronRight } from 'lucide-react';
 import './home.css';
 import logoImg from '../../assets/logo.png';
+import leftHeroImg from '../../assets/Photos_Book_donation/2015 - 2016/IMG_4305 (8).jpg';
+import rightHeroImg from '../../assets/Photos_Book_donation/2015 - 2016/IMG_4305 (4).jpg';
+import { HeroSidePhoto, HeroCornerWaves, CherryPetalShower } from './HeroDecorations';
 
 const Home = () => {
   const scrollToSection = (id) => {
@@ -21,6 +24,17 @@ const Home = () => {
           </svg>
         </div>
 
+        <HeroCornerWaves />
+        <CherryPetalShower />
+
+        <div className="hero-side-visual hero-side-left">
+          <HeroSidePhoto
+            side="left"
+            imageSrc={leftHeroImg}
+            alt="ဗလာစာအုပ်များ ထောက်ပံ့လှူဒါန်းမှု ကျောင်းသားကျောင်းသူများ"
+          />
+        </div>
+
         <div className="hero-content">
           <div className="hero-badge">
             <Award className="badge-icon" />
@@ -37,7 +51,9 @@ const Home = () => {
           </h1>
 
           <p className="hero-description">
-            "ဖူးပုရစ်တိုင်းပွင့်ရမည် - ပွင့်သောပန်းတိုင်းမွှေးရမည်"
+            <span className="motto-phrase">"ဖူးပုရစ်တိုင်းပွင့်ရမည်</span>
+            {' - '}
+            <span className="motto-phrase">ပွင့်သောပန်းတိုင်းမွှေးရမည်"</span>
           </p>
 
           <div className="hero-cta-container">
@@ -46,6 +62,14 @@ const Home = () => {
               <ChevronRight className="btn-icon" />
             </button>
           </div>
+        </div>
+
+        <div className="hero-side-visual hero-side-right">
+          <HeroSidePhoto
+            side="right"
+            imageSrc={rightHeroImg}
+            alt="ဗလာစာအုပ်များ ရရှိ၍ ပျော်ရွှင်နေသော ကျောင်းသားလေးများ"
+          />
         </div>
       </section>
     </div>

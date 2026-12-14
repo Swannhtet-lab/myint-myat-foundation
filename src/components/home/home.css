@@ -13,6 +13,7 @@
   min-height: 100vh;
   display: flex;
   align-items: center;
+  justify-content: center;
 }
 
 /* SVG Background Details */
@@ -36,9 +37,206 @@
   color: #0f766e;
 }
 
+/* Soft Corner Waves along lower edge */
+.hero-corner-waves {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 150px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.hero-waves-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* --- Large Border-Connected Flanking Left & Right Curved Photos --- */
+.hero-side-visual {
+  position: absolute;
+  top: 53%;
+  transform: translateY(-50%);
+  width: clamp(325px, 31vw, 475px);
+  z-index: 6;
+  pointer-events: none;
+}
+
+.hero-side-left {
+  left: 0;
+}
+
+.hero-side-right {
+  right: 0;
+}
+
+.hero-side-frame {
+  position: relative;
+  width: 100%;
+  pointer-events: auto;
+}
+
+.hero-blob-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 16px 32px rgba(0, 0, 0, 0.28));
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.hero-side-frame:hover .hero-blob-svg {
+  transform: translateY(-4px) scale(1.015);
+}
+
+/* Decorative Cherry Blossom Branch & Falling Petals (from src/assets) */
+.hero-cherry-cluster {
+  position: absolute;
+  bottom: -14px;
+  width: clamp(160px, 52%, 235px);
+  height: clamp(115px, 31%, 160px);
+  z-index: 8;
+  pointer-events: none;
+  filter: drop-shadow(0 8px 14px rgba(0, 0, 0, 0.28));
+}
+
+.cherry-cluster-left {
+  left: -8px;
+}
+
+.cherry-cluster-right {
+  right: -8px;
+  transform: scaleX(-1);
+}
+
+.hero-cherry-branch-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  transform-origin: left bottom;
+  transform: rotate(-28deg) translateY(8px);
+  animation: cherryBranchSway 6.5s ease-in-out infinite;
+}
+
+.cherry-cluster-right .hero-cherry-branch-img {
+  animation-delay: -2.2s;
+}
+
+/* Floating cherry blossom petals (container-mirrored identically for right side) */
+.hero-cherry-petal {
+  position: absolute;
+  width: clamp(16px, 11%, 24px);
+  height: auto;
+  pointer-events: none;
+  opacity: 0.92;
+  animation: petalDrift 5.5s ease-in-out infinite;
+}
+
+.hero-cherry-cluster .petal-1 {
+  top: -18px;
+  right: 14px;
+  transform: rotate(22deg);
+}
+
+.hero-cherry-cluster .petal-2 {
+  top: 26px;
+  right: -18px;
+  width: clamp(13px, 9%, 19px);
+  transform: rotate(-35deg);
+  animation-delay: -1.8s;
+}
+
+.hero-cherry-cluster .petal-3 {
+  bottom: 18px;
+  right: -8px;
+  width: clamp(12px, 8%, 17px);
+  transform: rotate(48deg);
+  animation-delay: -3.4s;
+}
+
+@keyframes cherryBranchSway {
+  0%, 100% {
+    transform: rotate(-28deg) translateY(8px);
+  }
+  50% {
+    transform: rotate(-25.5deg) translateY(6px);
+  }
+}
+
+@keyframes petalDrift {
+  0%, 100% {
+    transform: translateY(0px) rotate(12deg);
+    opacity: 0.9;
+  }
+  50% {
+    transform: translateY(6px) rotate(28deg);
+    opacity: 1;
+  }
+}
+
+/* Immediate 3-second slow cherry petal shower scoped to the hero section */
+.hero-petal-shower {
+  --mobile-y-factor: 1;
+  position: absolute;
+  inset: 0;
+  z-index: 12;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+}
+
+.falling-cherry-petal {
+  position: absolute;
+  top: var(--start-y, 14%);
+  left: var(--start-x, 50%);
+  width: var(--petal-size, 32px);
+  height: auto;
+  opacity: var(--start-opacity, 0.55);
+  will-change: transform, opacity;
+  animation: cherryPetalFall 3s linear 0s forwards;
+}
+
+@keyframes cherryPetalFall {
+  0% {
+    opacity: var(--start-opacity, 0.55);
+    transform: perspective(600px) translate3d(0, 0, 0) rotate(var(--rot-0, 0deg)) rotateX(0deg) rotateY(0deg);
+  }
+  8% {
+    opacity: var(--petal-opacity, 0.88);
+  }
+  25% {
+    transform: perspective(600px) translate3d(var(--sway-1, 18px), calc(var(--fall-y, 40vh) * var(--mobile-y-factor) * 0.26), 0) rotate(var(--rot-1, 30deg)) rotateX(18deg) rotateY(-12deg);
+  }
+  50% {
+    transform: perspective(600px) translate3d(var(--sway-2, 30px), calc(var(--fall-y, 40vh) * var(--mobile-y-factor) * 0.53), 0) rotate(var(--rot-2, 65deg)) rotateX(-16deg) rotateY(15deg);
+  }
+  75% {
+    opacity: var(--petal-opacity, 0.86);
+    transform: perspective(600px) translate3d(var(--sway-3, 14px), calc(var(--fall-y, 40vh) * var(--mobile-y-factor) * 0.78), 0) rotate(var(--rot-3, 95deg)) rotateX(14deg) rotateY(-10deg);
+  }
+  100% {
+    opacity: 0;
+    transform: perspective(600px) translate3d(var(--drift-x, 30px), calc(var(--fall-y, 40vh) * var(--mobile-y-factor)), 0) rotate(var(--rot-end, 130deg)) rotateX(-10deg) rotateY(14deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-cherry-branch-img,
+  .hero-cherry-petal,
+  .falling-cherry-petal {
+    animation: none;
+  }
+
+  .hero-petal-shower {
+    display: none;
+  }
+}
+
 /* Hero Content */
 .hero-content {
-  max-width: 1280px;
+  max-width: 560px;
   margin: 0 auto;
   padding: 24px 20px;
   position: relative;
@@ -65,6 +263,7 @@
   width: 18px;
   height: 18px;
   margin-right: 8px;
+  flex-shrink: 0;
 }
 
 .circular-hero-logo {
@@ -85,15 +284,6 @@
   box-shadow: 0 14px 34px rgba(0, 0, 0, 0.32), 0 0 0 6px rgba(251, 191, 36, 0.35);
 }
 
-@media (max-width: 640px) {
-  .circular-hero-logo {
-    width: 105px;
-    height: 105px;
-    padding: 10px;
-    margin-bottom: 18px;
-  }
-}
-
 .hero-title {
   font-size: clamp(2.2rem, 5vw, 4rem);
   line-height: 1.25;
@@ -111,7 +301,7 @@
 
 .title-main {
   display: block;
-  font-size: clamp(1.4rem, 3.5vw, 2.4rem);
+  font-size: clamp(1.4rem, 3.2vw, 2.35rem);
   color: #ccfbf1;
   margin-top: 8px;
   font-weight: 700;
@@ -125,6 +315,10 @@
   font-weight: 500;
   line-height: 1.7;
   font-style: italic;
+}
+
+.motto-phrase {
+  display: inline-block;
 }
 
 /* Button */
@@ -159,4 +353,148 @@
   margin-left: 8px;
   width: 20px;
   height: 20px;
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 1199px) and (min-width: 768px) {
+  .hero-side-visual {
+    width: clamp(205px, 27.5vw, 345px);
+  }
+
+  .hero-side-left {
+    left: 0;
+  }
+
+  .hero-side-right {
+    right: 0;
+  }
+
+  .hero-content {
+    max-width: clamp(330px, 44vw, 500px);
+  }
+
+  .hero-badge {
+    font-size: 0.88rem;
+    white-space: nowrap;
+  }
+}
+
+/* Mobile Responsive: larger border-connected LEFT & RIGHT photos flanking the centered logo */
+@media (max-width: 767px) {
+  .hero-section {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    justify-items: stretch;
+    column-gap: clamp(4px, 1.8vw, 12px);
+    row-gap: 0;
+    padding: 98px 0 54px;
+    min-height: auto;
+  }
+
+  .hero-content {
+    display: contents;
+  }
+
+  .hero-badge {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    justify-self: center;
+    font-size: 0.84rem;
+    padding: 7px 14px;
+    margin: 0 12px 20px;
+    z-index: 10;
+  }
+
+  .hero-side-visual {
+    position: relative;
+    top: auto;
+    left: auto;
+    right: auto;
+    transform: none;
+    grid-row: 2;
+    width: 100%;
+    max-width: 220px;
+    z-index: 6;
+  }
+
+  .hero-side-left {
+    grid-column: 1;
+    justify-self: start;
+  }
+
+  .hero-side-right {
+    grid-column: 3;
+    justify-self: end;
+  }
+
+  .central-logo-container {
+    grid-column: 2;
+    grid-row: 2;
+    justify-self: center;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .circular-hero-logo {
+    width: clamp(72px, 19vw, 96px);
+    height: clamp(72px, 19vw, 96px);
+    padding: 8px;
+    margin: 0;
+  }
+
+  .hero-cherry-cluster {
+    bottom: -8px;
+    width: clamp(76px, 56%, 115px);
+    height: clamp(54px, 34%, 82px);
+  }
+
+  .cherry-cluster-left {
+    left: -4px;
+  }
+
+  .cherry-cluster-right {
+    right: -4px;
+  }
+
+  .hero-title {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    justify-self: center;
+    padding: 0 16px;
+    margin-top: 18px;
+    margin-bottom: 12px;
+    z-index: 10;
+  }
+
+  .hero-description {
+    grid-column: 1 / -1;
+    grid-row: 4;
+    justify-self: center;
+    margin-top: 8px;
+    padding: 0 16px;
+    z-index: 10;
+  }
+
+  .hero-petal-shower {
+    --mobile-y-factor: 0.72;
+  }
+
+  .falling-cherry-petal {
+    width: calc(var(--petal-size, 32px) * 0.78);
+  }
+
+  .falling-cherry-petal.petal-desktop-only {
+    display: none;
+  }
+
+  .hero-cta-container {
+    grid-column: 1 / -1;
+    grid-row: 5;
+    justify-self: center;
+    margin-top: 24px;
+    z-index: 10;
+  }
 }
