@@ -98,6 +98,26 @@
   max-width: 440px;
 }
 
+.contact-row.address-row {
+  align-items: flex-start;
+}
+
+.address-row .contact-text-sentence {
+  align-items: flex-start;
+  min-height: 2.2rem;
+}
+
+.address-row .contact-label,
+.address-row .contact-value {
+  padding-top: 0.15rem;
+}
+
+.address-row .contact-value {
+  text-align: left;
+  line-height: 1.6;
+  max-width: 290px;
+}
+
 .footer-section .icon-box {
   width: 2.2rem;
   height: 2.2rem;
@@ -111,9 +131,9 @@
 }
 
 .contact-text-sentence {
-  display: flex;
+  display: grid;
+  grid-template-columns: 3.75rem minmax(0, 1fr);
   align-items: center;
-  justify-content: space-between;
   width: 100%;
   font-size: 0.95rem;
   gap: 16px;
@@ -127,8 +147,9 @@
 
 .contact-value {
   color: #cbd5e1;
-  text-align: right;
-  margin-left: auto;
+  text-align: left;
+  line-height: 1.5;
+  margin-left: 0;
 }
 
 /* Brand */

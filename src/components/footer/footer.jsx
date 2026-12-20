@@ -21,34 +21,28 @@ const Footer = () => {
           <div className="footer-contact">
             <h3 className="footer-contact-title">ဆက်သွယ်ရန်</h3>
             <div className="contact-list">
-              <div className="contact-row">
+              <div className="contact-row address-row">
                 <span className="icon-box"><MapPin size={18} /></span>
                 <div className="contact-text-sentence">
                   <span className="contact-label">လိပ်စာ</span>
-                  <span className="contact-value">Pyin Oo Lwin, Myanmar</span>
+                  <span className="contact-value">အမှတ် (ထ/၅၇) ၊ ပိတောက်လမ်း၊ ရပ်ကွက်ကြီး (၈)၊ ပြင်ဦးလွင်မြို့ ။</span>
                 </div>
               </div>
               <div className="contact-row">
                 <span className="icon-box"><Phone size={18} /></span>
                 <div className="contact-text-sentence">
                   <span className="contact-label">ဖုန်း</span>
-                  <span className="contact-value">+95 9 xxx xxx xxx</span>
+                  <span className="contact-value">09-5012485 , 09-40255183</span>
                 </div>
               </div>
               <div className="contact-row">
                 <span className="icon-box"><Mail size={18} /></span>
                 <div className="contact-text-sentence">
                   <span className="contact-label">Email</span>
-                  <span className="contact-value">info@myintmyatfoundation.org</span>
+                  <span className="contact-value">myintmyatfoundation@gmail.com</span>
                 </div>
               </div>
-              <div className="contact-row">
-                <span className="icon-box"><Globe size={18} /></span>
-                <div className="contact-text-sentence">
-                  <span className="contact-label">Facebook</span>
-                  <span className="contact-value">Myint Myat Foundation</span>
-                </div>
-              </div>
+             
             </div>
           </div>
 
@@ -59,8 +53,7 @@ const Footer = () => {
                 <img src={logoImg} alt="Myint Myat Foundation logo" />
               </div>
               <div>
-                <div className="brand-name-main">Myint Myat Foundation</div>
-                <div className="brand-name-sub">Empowering Communities</div>
+                <div className="brand-name-main">မြင့်မြတ် ပညာရေး‌ ဖောင်ဒေးရှင်း</div>
               </div>
             </div>
             <p className="footer-tagline">
